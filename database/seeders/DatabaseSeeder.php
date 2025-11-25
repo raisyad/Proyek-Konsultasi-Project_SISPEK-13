@@ -199,7 +199,7 @@ class DatabaseSeeder extends Seeder
             'name' => 'SMK NEGERI 13 BANDUNG',
             'username' => 'Admin',
             'email' => 'bdg133s3mk4@gmail.com',
-            'password' => '$2y$10$3davSUhRMQwfaxlTvK8F0u5DGmRHr6ea7gjL2i5QGLkCiVeIZhJ8G',
+            'password' => '$2a$12$x9pXgHc0hMo49Po2wD/mv.5HG9O4w5CupyoHnZhXRtBaVyvPcBn6a',
         ]);
 
         // Organisasi

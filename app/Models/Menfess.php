@@ -8,5 +8,5 @@ use Illuminate\Database\Eloquent\Model;
 class Menfess extends Model {
     use HasFactory;
 
-    protected $fillable = ['from', 'to', 'message'];
+    protected $fillable = ['from', 'to', 'message', 'submit_at'];
 }
